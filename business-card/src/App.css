@@ -1,0 +1,98 @@
+
+body {
+  margin: 0;
+  color: white;
+}
+
+.main-container {
+  background-color: #161619;
+  height: 100vh;
+}
+
+.image-container{
+  background-color: green;
+  width: 317px;
+  margin: auto;
+}
+
+.info-content {
+  background-color: #1A1B21;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.info-content h3,
+.info-content p 
+{
+    margin: 0;
+}
+
+.image {
+  width: 317px;
+  height: 317px;
+  width: 100%;
+  display: block;
+}
+
+.name {
+  font-size: 25px;
+  /* width: 317px; */
+}
+
+.designation {
+  color: #F3BF99;
+  font-size: 12px;
+}
+
+span {
+  font-size: 10px;
+  color: #F5F5F5;
+}
+
+button {
+  width: 247px;
+  height: 34px;
+}
+
+.about-section, .intrest-section {
+  background-color: #1A1B21;
+  width: 317px;
+  box-sizing: border-box;
+  padding: 22px;
+  margin: auto;
+}
+
+.about-section h2,
+.about-section p,
+.intrest-section h2, 
+.intrest-section p
+ {
+  margin: 0;
+}
+
+.about-section h2, .intrest-section h2 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.about-section p, .intrest-section p {
+  width: 243px;
+  font-size: 12px;
+}
+
+.footer {
+  background-color: #161619;
+  width: 317px;
+  box-sizing: border-box;
+  padding: 8px;
+  text-align: center;
+  margin: auto;
+}
+
+i {
+  font-size: 22px;
+  color: #918E9B;
+  margin-right: 8px;
+}
